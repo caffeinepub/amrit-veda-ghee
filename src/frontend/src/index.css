@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.963 0.018 87;
+    --foreground: 0.22 0.04 56;
+    --card: 0.99 0.005 87;
+    --card-foreground: 0.22 0.04 56;
+    --popover: 0.99 0.005 87;
+    --popover-foreground: 0.22 0.04 56;
+    --primary: 0.72 0.12 74;
+    --primary-foreground: 0.22 0.04 56;
+    --secondary: 0.92 0.03 78;
+    --secondary-foreground: 0.22 0.04 56;
+    --muted: 0.92 0.025 78;
+    --muted-foreground: 0.52 0.05 60;
+    --accent: 0.72 0.12 74;
+    --accent-foreground: 0.22 0.04 56;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.035 80;
+    --input: 0.88 0.035 80;
+    --ring: 0.72 0.12 74;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.963 0.018 87;
+    --sidebar-foreground: 0.22 0.04 56;
+    --sidebar-primary: 0.72 0.12 74;
+    --sidebar-primary-foreground: 0.22 0.04 56;
+    --sidebar-accent: 0.92 0.03 78;
+    --sidebar-accent-foreground: 0.22 0.04 56;
+    --sidebar-border: 0.88 0.035 80;
+    --sidebar-ring: 0.72 0.12 74;
+    --gold: 0.72 0.12 74;
+    --gold-deep: 0.64 0.13 70;
+    --cream: 0.963 0.018 87;
+    --beige: 0.92 0.03 78;
+    --brown-dark: 0.22 0.04 56;
+    --brown-body: 0.52 0.05 60;
+    --footer-bg: 0.32 0.065 185;
+    --footer-text: 0.9 0.03 185;
+    --whatsapp: 0.62 0.15 145;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Cormorant Garamond", serif;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: "Cormorant Garamond", serif;
+  }
+  .font-sans {
+    font-family: "Inter", sans-serif;
+  }
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .text-gold-deep {
+    color: oklch(var(--gold-deep));
+  }
+  .bg-cream {
+    background-color: oklch(var(--cream));
+  }
+  .bg-beige {
+    background-color: oklch(var(--beige));
+  }
+  .bg-footer {
+    background-color: oklch(var(--footer-bg));
+  }
+  .text-footer {
+    color: oklch(var(--footer-text));
+  }
+  .btn-whatsapp {
+    background-color: oklch(var(--whatsapp));
+    color: #fff;
+  }
+  .btn-whatsapp:hover {
+    background-color: oklch(0.56 0.14 145);
+  }
+  .gold-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.78 0.13 74),
+      oklch(0.64 0.13 70)
+    );
+  }
+  .card-shadow {
+    box-shadow: 0 4px 24px oklch(0.22 0.04 56 / 0.08), 0 1px 4px
+      oklch(0.22 0.04 56 / 0.05);
+  }
+  .card-shadow-hover {
+    box-shadow: 0 8px 40px oklch(0.22 0.04 56 / 0.14), 0 2px 8px
+      oklch(0.22 0.04 56 / 0.08);
+  }
+  .shadow-gold {
+    box-shadow: 0 4px 20px oklch(0.72 0.12 74 / 0.3);
+  }
+}
